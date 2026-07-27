@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi, I’m Calvince Ongwena. I’m a computer Science student based in Nairobi, Kenya with a strong interest in AI automation, IT support, and building practical tech solutions. Currently focused on creating AI agents, workflow automations, and business automation systems using modern no code and low code tools while improving my software development skills. 👋
 
 <!--
 **Ongwenaration/Ongwenaration** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
